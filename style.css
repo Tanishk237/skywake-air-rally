@@ -109,3 +109,24 @@ kbd{font:700 13px Outfit;border:1px solid #ffffff85;padding:2px 6px;border-radiu
 @media(max-width:760px),(pointer:coarse){#opponent{top:calc(var(--pad) + 68px);font-size:14px;padding:6px 9px}#gap{font-size:13px}}
 @media(max-width:600px){#opponent{left:auto;right:var(--pad);top:85px}#progress{left:var(--pad);transform:none;top:85px}#call{top:25%}}
 @media(max-height:560px) and (orientation:landscape){#opponent{top:78px;left:16px;right:auto}#progress{top:15px;left:50%;transform:translateX(-50%)}.actions{gap:2.4vh}.menu{top:47%}}
+/* Public matchmaking */
+#dismissDialog{width:44px;height:44px;padding:0;z-index:1;touch-action:manipulation}
+#dismissDialog svg{pointer-events:none}
+#dismissDialog:hover,#dismissDialog:active{transform:none}
+.quickCopy{margin:0 0 6px}
+.privacy{font-size:14px;color:#d1eaff;margin:0 0 12px;line-height:1.35}
+#content #findMatch{margin-top:12px}
+#findMatch svg{width:1.05em;height:1.05em}
+.divider{display:flex;align-items:center;gap:12px;margin:26px 0 14px;font-size:14px;color:#ffda56;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.divider:before,.divider:after{content:'';height:1px;background:#b4dfff55;flex:1}
+#joinForm{margin-top:18px}
+#content #hostRace{margin-top:12px;height:46px;font-size:18px}
+#content #pick,#content #joinCode{font-size:16px}
+#elapsed{text-align:center;color:var(--gold);font:36px Race;font-variant-numeric:tabular-nums}
+#readyTime{text-align:center;margin-top:6px;color:#ffdf7a}
+.searchHint{font-size:16px;text-align:center;margin:12px auto 20px;max-width:310px}
+.radar{display:grid;place-items:center;position:relative;color:#ffda56;width:80px;aspect-ratio:1;margin:22px auto 10px;border-radius:50%;background:#082b62}
+.radar svg{width:41px;height:41px;stroke-width:1.5}
+.radar:after{position:absolute;content:'';inset:0;border:3px solid #87c7ff55;border-top-color:#ffda56;animation:orbit 1s linear infinite;border-radius:50%}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@media(max-height:650px){#content:has(#findMatch){padding:20px 24px}#content:has(#findMatch) h2{margin-bottom:12px}.divider{margin:20px 0 10px}#joinForm{margin-top:13px}#content #pick,#content #joinCode{padding-block:10px}}
