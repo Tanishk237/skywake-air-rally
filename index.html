@@ -9,10 +9,12 @@
 <link rel="icon" href="icon.svg">
 <link rel="preload" href="race.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="skywake.jpg" as="image">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="pilots" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3.5"/><path d="M2 20v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2m0-16a3.5 3.5 0 0 1 0 6.5m2 3a5 5 0 0 1 4 5V20"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 14l4-4m-3-3 3-3a4.5 4.5 0 1 1 6 6l-3 3m-4 4-3 3a4.5 4.5 0 1 1-6-6l3-3"/></symbol>
 <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4.6Q5 1 8.3 2.9L21 10.3q3 1.7 0 3.4L8.3 21.1Q5 23 5 19.4Z"/></symbol>
 <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z" fill="currentColor"/><path d="M16 8.5q3 3.5 0 7M19 5q6 7 0 14"/></symbol>
 <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z" fill="currentColor"/><path d="m16 10 5 5m0-5-5 5"/></symbol>
@@ -45,6 +47,7 @@
 <div class="sub"><i></i>AIR RALLY<i></i></div></h1>
 <div class="actions">
 <button id="start" class="primary"><svg><use href="#play"/></svg>Start Flight</button>
+<button id="multi" class="secondary"><svg><use href="#pilots"/></svg>Multiplayer</button>
 <button id="courses" class="secondary"><svg><use href="#map"/></svg>Courses</button>
 <button id="help" class="secondary"><svg><use href="#info"/></svg>How to Play</button>
 </div>
@@ -53,6 +56,7 @@
 <section id="hud" hidden>
 <div class="timing"><span id="courseName"></span><b id="clock">0:00.00</b></div>
 <div id="progress"><svg><use href="#flag"/></svg><b id="gates"></b><span id="track"></span></div>
+<div id="opponent" hidden><span>Rival</span> <b id="rivalScore"></b><span id="gap"></span></div>
 <div id="call" role="status"></div>
 <svg id="reticle" aria-hidden="true" viewBox="0 0 44 22"><path d="M3 10H16M28 10H41M22 5V2" /><circle cx="22" cy="10" r="5.5"/></svg>
 <div id="guide" hidden>➤</div>
@@ -63,5 +67,5 @@
 </section>
 <nav><button class="round" id="audio" aria-label="Mute sound"><svg><use href="#sound"/></svg></button><button class="round" id="fullscreen" aria-label="Full screen"><svg><use href="#full"/></svg></button><button class="round" id="pauseBtn" aria-label="Pause flight" hidden><svg><use href="#pause"/></svg></button></nav>
 <dialog id="panel" aria-labelledby="heading"><div id="content"></div></dialog>
-<script type="module" src="game.js"></script>
+<script type="module" src="game.js?v=2"></script>
 </body></html>
